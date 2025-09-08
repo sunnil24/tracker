@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "HydroCal — Water + Calorie Tracker",
+  "version": "0.1.0",
+  "description": "Track daily water and calories, get reminders, view progress, and sync across devices.",
+  "action": {
+    "default_title": "HydroCal",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "storage",
+    "notifications",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  }
+}
+
